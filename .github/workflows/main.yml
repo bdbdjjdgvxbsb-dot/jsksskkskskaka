@@ -1,0 +1,9 @@
+workflows:
+  android-workflow:
+    name: Android Build
+    environment:
+      java: 17
+    scripts:
+      - ./gradlew assembleRelease
+    artifacts:
+      - app/build/outputs/apk/release/*.apk
